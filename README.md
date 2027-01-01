@@ -9,6 +9,8 @@ If you train new staff in a hotel, what would you type into a search box to find
 
 Luna helps people discover remote work, grants, scholarships, fellowships, internships, paid speaking and other opportunities. Start with a guided profile or a résumé. Search for free, or choose a monitoring plan so Luna keeps looking between visits.
 
+[![Nicole compares a remote training role with instructional design in Luna’s fictional feed](january.jpg)](VISUAL-TOUR.md)
+
 ## A day with Luna
 
 1. **Set a goal.** Tell Luna what you already do and what you want to try next.
