@@ -1,3 +1,5 @@
+![Luna, your personal opportunity scout](portfolio-cover.jpg)
+
 # Luna
 **Your personal opportunity scout** · Built by [Keron Rose](https://github.com/keronrose/keronrose) for the Caribbean and emerging markets. Open worldwide.
 
